@@ -23,7 +23,7 @@
 GitHub Pages で公開しています。  
 以下のURLからページを見ることができます。
 
-https://satoru-tanaka-1977.github.io/codejump-Recipe-Diary/
+https://satoru-tanaka-1977.github.io/codejump-RecipeDiary-v2/
 
 ## 補足
 まだ学習途中ですが、  
